@@ -1,6 +1,6 @@
 # Gayathri G, Portfolio Website
 
-
+https://gayathri-000.github.io/Gayathri_Portfolio/
 
 ## Folder structure
 
